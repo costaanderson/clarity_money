@@ -1,0 +1,92 @@
+Eu montei assim, dentro da pasta de clientes ativos, tem o nome de todos os clientes, aí dentro da pasta do cliente tem uma pasta chamada transcrição ou transcrições. 
+É o mesmo nome de todas as pastas, e aí lá dentro está as transcrições de todos os clientes. Foi assim que eu organizei, pensando na análise, porque se ela tinha que acessar a pasta, 
+achei que ela fosse entrar naquelas pastas e ler tudo que tinha em cada uma das pastas, não sei como é que ela pensa, entendeu? Mas você acha que assim funciona para ela ler? Porque o caminho, 
+assim, tem lá o nome Anderson, transcrições e as transcrições dos clientes.
+
+Você acha que ela consegue seguir esse caminho ou tem que fazer um caminho diferente?
+
+E esse ponto da dona poderia ler as transcrições das coisas e me dá sugestões sobre os clientes e coisas assim também vai me ajudar muito pra pensar algumas vezes em como ser mais estratégico com o cliente 
+sabe?
+Outros pontos que precisam ajustar:
+
+- Toda vez que eu cadastro um cliente novo por mais que eu coloco a etapa do pipeline, ele fica como novo ( primeira etapa) e eu tenho que arrastando ele manualmente. 
+Outra coisa que seria bom aqui é conseguir fazer ações em massa onde eu seleciono vários Leeds e consigo arrastar eles
+Outro ponto seria legal conseguir colocar mais de uma categoria por cliente e depois consegui filtrar. Se eu conseguir filtrar consigo ver por exemplo quantos clientes chegam endividados, 
+quantos clientes chegaram para sua organização financeira mesmo
+
+Exemplo do resultado da execução da Donna:
+Bom dia! Hoje é segunda-feira, 05 de outubro de 2026.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+💛 SEÇÃO A · ENGAJAMENTO
+━━━━━━━━━━━━━━━━━━━━━━━
+
+1. *Radar de Datas Especiais:* Nenhuma data especial cadastrada para os próximos 7 dias.
+2. *Radar de Ativação:* Nenhum gatilho de reativação disparado para hoje.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+🗂️ SEÇÃO B · BRIEFING
+━━━━━━━━━━━━━━━━━━━━━━━
+
+10:00 · Academia [Google] — PF/PJ a identificar
+Última sessão: Sem histórico no sistema.
+🔴 Tarefas atrasadas: Nenhuma.
+⏳ Em aberto: Nenhuma.
+⚠️ Antes de entrar: Cliente não cadastrado no sistema. Verifique se é uma reunião comercial, parceria ou novo atendimento.
+📋 Endereçar hoje: Mapeamento inicial, identificação do modelo (PF/PJ) e dores financeiras/emocionais.
+💬 Contexto comportamental: Sem dados prévios disponíveis; inicie o mapeamento do perfil.
+
+---
+
+13:00 · Marketing — Reunião Interna / Operacional
+Última sessão: Sem histórico no sistema.
+🔴 Tarefas atrasadas: Nenhuma.
+⏳ Em aberto: Nenhuma.
+⚠️ Antes de entrar: *Conflito de agenda!* Há dois compromissos de "Marketing" marcados exatamente para as 13:00. Confirme qual é o válido.
+📋 Endereçar hoje: Alinhamento de estratégias de marketing/aquisição.
+💬 Contexto comportamental: Reunião interna.
+
+---
+
+13:00 · Marketing [Google] — Reunião Interna / Operacional
+Última sessão: Sem histórico no sistema.
+🔴 Tarefas atrasadas: Nenhuma.
+⏳ Em aberto: Nenhuma.
+⚠️ Antes de entrar: *Atenção ao choque de horário* com a outra entrada de Marketing de 13:00.
+📋 Endereçar hoje: Reorganizar o slot no Google Agenda se for duplicidade.
+💬 Contexto comportamental: Reunião interna.
+
+---
+
+20:00 · Reunião - Francy [Google] — PF/PJ a identificar
+Última sessão: Sem histórico no sistema.
+🔴 Tarefas atrasadas: Nenhuma.
+⏳ Em aberto: Nenhuma.
+⚠️ Antes de entrar: Sem dados vinculados no sistema. Prepare-se para uma conversa de alinhamento e escuta ativa.
+📋 Endereçar hoje: Entender momento atual, objetivos e iniciar mapeamento comportamental.
+💬 Contexto comportamental: Sem dados prévios disponíveis.
+
+---
+
+21:00 · Consultoria - Thais e Tadashi [Google] — PF (Casal)
+Última sessão: Sem histórico no sistema.
+🔴 Tarefas atrasadas: Nenhuma.
+⏳ Em aberto: Nenhuma.
+⚠️ Antes de entrar: Sem ficha cadastral no sistema. Por ser atendimento em dupla/casal no fim da noite, foco total em alinhar as expectativas de ambos.
+📋 Endereçar hoje: Mapear dinâmicas relacionais com o dinheiro e diagnosticar o momento do casal.
+💬 Contexto comportamental: Sem dados prévios disponíveis; priorize criar um ambiente seguro de fala.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+🧭 SEÇÃO C · ENERGIA
+━━━━━━━━━━━━━━━━━━━━━━━
+
+Carga de hoje: 5 reuniões — 0 PJ · 0 PF (5 não vinculadas/internas)
+Dia com atenção tripla: você tem um conflito de horários duplicado às 13:00 e a agenda se estende até as 21:00. Como todos os atendimentos estão sem dados no sistema, a carga mental de mapeamento do zero será alta — guarde energia para as reuniões noturnas.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+📊 RESUMO
+━━━━━━━━━━━━━━━━━━━━━━━
+5 reuniões · 0 PJ · 0 PF · 0 tarefas atrasadas · 0 gatilhos de engajamento · 0 novos leads
+ 
+Eu rodei a Donna hoje e os horários que ela apresenta estão errados. Fora isso, acho que ela não está conseguindo ler as transcrições nas pastas dos clientes
+Eu consegui dar o cheque nas tarefas que eu coloquei ontem. Isso ficou bem legal porque eu posso encher de tarefa aqui hehehe
